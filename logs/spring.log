@@ -1,0 +1,37 @@
+2024-07-04-18:18:51 - Starting SprintBarber1Application using Java 17.0.4.1 on LIN83006300 with PID 30076 (C:\spring-workspace\SprintBarber1-20221027T071507Z-001\SprintBarber1\target\classes started by relabba in C:\spring-workspace\SprintBarber1-20221027T071507Z-001\SprintBarber1)
+2024-07-04-18:18:51 - No active profile set, falling back to default profiles: default
+2024-07-04-18:18:51 - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-07-04-18:18:51 - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-07-04-18:18:52 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-07-04-18:18:52 - Finished Spring Data repository scanning in 78 ms. Found 6 JPA repository interfaces.
+2024-07-04-18:18:53 - Tomcat initialized with port(s): 8006 (http)
+2024-07-04-18:18:53 - Starting service [Tomcat]
+2024-07-04-18:18:53 - Starting Servlet engine: [Apache Tomcat/9.0.48]
+2024-07-04-18:18:53 - At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2024-07-04-18:18:53 - Initializing Spring embedded WebApplicationContext
+2024-07-04-18:18:53 - Root WebApplicationContext: initialization completed in 2000 ms
+2024-07-04-18:18:53 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-07-04-18:18:53 - HHH000412: Hibernate ORM core version 5.4.32.Final
+2024-07-04-18:18:53 - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2024-07-04-18:18:53 - HikariPool-1 - Starting...
+2024-07-04-18:18:54 - HikariPool-1 - Start completed.
+2024-07-04-18:18:54 - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2024-07-04-18:18:55 - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2024-07-04-18:18:55 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-07-04-18:18:55 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-07-04-18:18:56 - Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2Controller#getDocumentation(String, HttpServletRequest)]
+2024-07-04-18:18:56 - LiveReload server is running on port 35729
+2024-07-04-18:18:56 - Will secure Ant [pattern='/admin/**'] with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5676a9b9, org.springframework.security.web.context.SecurityContextPersistenceFilter@6efe41c0, org.springframework.security.web.header.HeaderWriterFilter@55ef4a63, org.springframework.security.web.authentication.logout.LogoutFilter@1d1c73f9, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@25a487db, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@d1a1067, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6036eb0c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@74c54a6a, org.springframework.security.web.session.SessionManagementFilter@6db73a49, org.springframework.security.web.access.ExceptionTranslationFilter@4b86b764, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@b07eb39]
+2024-07-04-18:18:56 - Will secure Ant [pattern='/**'] with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@160a6601, org.springframework.security.web.context.SecurityContextPersistenceFilter@6042ece2, org.springframework.security.web.header.HeaderWriterFilter@4f2e719d, org.springframework.security.web.authentication.logout.LogoutFilter@22c6689d, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@dc3bdd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@158f5edb, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2991776e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7f2226a1, org.springframework.security.web.session.SessionManagementFilter@6bf58dd, org.springframework.security.web.access.ExceptionTranslationFilter@1ccd3eb7, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@a26e57b]
+2024-07-04-18:18:56 - Tomcat started on port(s): 8006 (http) with context path ''
+2024-07-04-18:18:56 - Context refreshed
+2024-07-04-18:18:56 - Found 1 custom documentation plugin(s)
+2024-07-04-18:18:56 - Scanning for api listing references
+2024-07-04-18:18:57 - Started SprintBarber1Application in 6.163 seconds (JVM running for 7.35)
+2024-07-04-18:19:32 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-07-04-18:19:32 - Initializing Servlet 'dispatcherServlet'
+2024-07-04-18:19:32 - Completed initialization in 0 ms
+2024-07-04-18:20:56 - Application shutdown requested.
+2024-07-04-18:20:56 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-07-04-18:20:56 - HikariPool-1 - Shutdown initiated...
+2024-07-04-18:20:56 - HikariPool-1 - Shutdown completed.
